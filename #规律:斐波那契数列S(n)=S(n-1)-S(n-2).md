@@ -5,7 +5,8 @@
         // #  总共：第一个月：1 第二个月:1 第三个月:2 第四个月:3,第五个月:5.,第六个月:8
         // #规律:斐波那契数列S(n)=S(n-1)+S(n-2)
        递归
-        function rabbit(num) {
+        
+function rabbit(num) {
            if(num==1|| num==2) {
                return 1;
            }
